@@ -7,11 +7,24 @@ description: Claude Code CLI and integration for AI-powered coding assistance in
 
 Claude Code is Anthropic's AI-powered coding assistant that works directly in your development environment. Use this skill when you need help with Claude Code setup, configuration, or advanced workflows.
 
-## Quick Start
+## 🌐 Documentation / 文档
 
-### Installation
+This repository contains comprehensive documentation for Claude Code. Choose your language:
 
-Claude Code can be installed via multiple methods:
+**中文文档 (Chinese):**
+- [README-zh.md](./README-zh.md) - 完整的中文使用指南
+- 适用于：需要中文文档或习惯中文术语的用户
+
+**English Documentation:**
+- [README-en.md](./README-en.md) - Complete English guide
+-适用于：English-speaking users and developers
+
+**Additional References:**
+- See [references/](./references/) directory for detailed guides on MCP integration, CLI commands, best practices, and more.
+
+---
+
+## Quick Start / 快速开始
 
 **Native Install (Recommended):**
 ```bash
